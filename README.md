@@ -9,7 +9,7 @@ The following were used to build this website:
 * Google Fonts (via CDN)
 * VSCode (am I supposed to put that gng??)
 
-# Conslusion
+# Conclusion
 I don't know why I put this here, but let it sink! btw this webpage is cool, but not as cool as you :)
 
 # :D
