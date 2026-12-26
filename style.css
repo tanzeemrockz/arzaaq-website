@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+FR+Trad+Guides&display=swap');
+
+.display {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.cursive {
+  font-family: "Playwrite FR Trad Guides", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.harry {
+  font-family: "Grenze Gotisch", serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+body {
+    min-height: 90vh;
+    margin: 0;
+    background-image: url(background.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
